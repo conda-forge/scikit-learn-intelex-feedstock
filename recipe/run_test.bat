@@ -29,6 +29,7 @@ if "%PYTHON%"=="python" (
 )
 
 set SCIPY_ARRAY_API=1
+set MKL_CBWR=AUTO
 
 
 rem CPU package must not contain the DPC backend (split into scikit-learn-intelex-gpu).

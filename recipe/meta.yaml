@@ -3,7 +3,7 @@
 {% set name = "scikit-learn-intelex" %}
 {% set buildnumber = 0 %}
 # version is set manually in feedstocks and through git tag in repo
-{% set version = "2026.2.0" %}
+{% set version = "2026.3.0" %}
 
 package:
   # Top-level package name is a placeholder - name not used directly.
@@ -14,9 +14,7 @@ package:
 # Reminder: source should point to path for repo or github archive for feedstock
 source:
   url: https://github.com/uxlfoundation/scikit-learn-intelex/archive/{{ version }}.tar.gz
-  sha256: 739b57f9d2a199d02854a4c39a3d81bb86aa1c1165c552ed6f32df3671b63a48
-  patches:
-    - patches/0008-2026-2-patches.patch
+  sha256: bb456d07a50fd0b20f38ea1a71f3801d543666daa947a5c1387c8e4ae98f9f43
 # source:
 #   path: ..
 
@@ -106,6 +104,8 @@ outputs:
         - setup.cfg
         - examples
         - tests
+        - scripts/build_backend.py
+        - scripts/CMakeLists.txt
       script: run_test.sh  # [linux]
       script: run_test.bat  # [win]
     about:

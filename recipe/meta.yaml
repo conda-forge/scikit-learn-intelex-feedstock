@@ -88,6 +88,8 @@ outputs:
         - pandas
         - xgboost
         - lightgbm
+        # provide `fi_info` as a workaround to avoid failure of the deactivation script
+        - libfabric-bin  # [linux]
         - treelite
         # TODO: update this once shap gets builds for py315
         - shap  # [py<315]

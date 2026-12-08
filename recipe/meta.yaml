@@ -99,6 +99,9 @@ outputs:
         - array-api-strict <2.4  # [py<312]
         - polars
         - numpy >=2.2
+        # Transitive dependencies needed by IMPI
+        - pygobject
+        - xvfbwrapper  # [linux]
       source_files:
         - .ci
         - setup.cfg
